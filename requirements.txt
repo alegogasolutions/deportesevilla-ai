@@ -1,0 +1,10 @@
+# Dependencias a fijar y verificar al implementar los módulos
+langgraph
+langchain
+langchain-google-genai
+chromadb
+streamlit
+python-dotenv
+httpx
+pypdf
+pytest

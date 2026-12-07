@@ -1,10 +1,33 @@
-# Dependencias a fijar y verificar al implementar los módulos
-langgraph
-langchain
-langchain-google-genai
-chromadb
-streamlit
-python-dotenv
-httpx
-pypdf
-pytest
+
+# ==================================================
+# DeporteSevilla AI
+# Dependencias del proyecto
+# Entorno validado: Python 3.10.11 - Windows
+# ==================================================
+
+# Arquitectura multiagente y Human-in-the-Loop
+langgraph==1.2.22
+typing-extensions==4.16.0
+
+# Inteligencia artificial generativa y multimodal
+google-genai==2.33.0
+
+# RAG, embeddings y recuperación híbrida
+chromadb==1.5.9
+sentence-transformers==6.3.0
+rank-bm25==0.2.2
+
+# Procesamiento documental
+pypdf==7.1.1
+
+# Servicios externos HTTP
+requests==2.34.2
+
+# Interfaz gráfica
+streamlit==1.65.0
+
+# Configuración y variables de entorno
+python-dotenv==1.2.4
+
+# Pruebas automatizadas
+pytest==9.2.0

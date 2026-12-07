@@ -1,8 +1,41 @@
+# ==================================================
+# DeporteSevilla AI
+# Archivos excluidos del repositorio Git
+# ==================================================
+
+# Credenciales y variables de entorno
 .env
-.venv/
-__pycache__/
-.pytest_cache/
-*.pyc
+.env.*
+!.env.example
 .streamlit/secrets.toml
+
+# Entornos virtuales
+.venv/
+.venv_validacion/
+venv/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Pruebas automatizadas y cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Base de datos vectorial y datos procesados
 data/chroma/
 data/processed/
+
+# Imagenes subidas por usuarios
+data/images/*
+
+# Archivos temporales y registros
+*.log
+*.tmp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
